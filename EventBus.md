@@ -4,7 +4,11 @@ In charge of watching a subscriber / webview pair. If any event is captured, it 
 
 ## Properties
 
-![Tumbleweed](https://media.giphy.com/media/ELOrf66Yj8GyI/giphy.gif)
+```swift
+var name: String {
+    return self.dispatcher!.name
+}
+```
 
 ## Methods
 
@@ -51,7 +55,6 @@ func registerOnMain(eventName: String, callback: (String, AnyObject?) -> Void)
 ```swift    
 /**
  * Unregisters subscriber from bus
- * @param subscriber Should be the same one than provided when registering.
  */
-func unregister(subscriber: AnyObject)
+func unregister()
 ```
